@@ -1,0 +1,39 @@
+{
+  "best_model": "SVM",
+  "selected_by": "cv_f1_macro",
+  "split": "RANDOM stratified (optimistic - too few sessions)",
+  "n_train": 405,
+  "n_test": 135,
+  "results": [
+    {
+      "model": "KNN",
+      "cv_f1_macro": 0.8515159439,
+      "test_accuracy": 0.8740740741,
+      "test_precision_macro": 0.8667732903,
+      "test_recall_macro": 0.8703477146,
+      "test_f1_macro": 0.8673834739,
+      "latency_ms": 2.611814,
+      "best_params": "{\"n_neighbors\": 5, \"weights\": \"distance\"}"
+    },
+    {
+      "model": "RandomForest",
+      "cv_f1_macro": 0.851036025,
+      "test_accuracy": 0.8592592593,
+      "test_precision_macro": 0.858672125,
+      "test_recall_macro": 0.8555255802,
+      "test_f1_macro": 0.8564216361,
+      "latency_ms": 56.066331,
+      "best_params": "{\"max_depth\": 10, \"min_samples_leaf\": 1, \"n_estimators\": 300}"
+    },
+    {
+      "model": "SVM",
+      "cv_f1_macro": 0.8617935036,
+      "test_accuracy": 0.8740740741,
+      "test_precision_macro": 0.8756364396,
+      "test_recall_macro": 0.8703477146,
+      "test_f1_macro": 0.8717831065,
+      "latency_ms": 0.373354,
+      "best_params": "{\"C\": 10, \"gamma\": 0.003}"
+    }
+  ]
+}

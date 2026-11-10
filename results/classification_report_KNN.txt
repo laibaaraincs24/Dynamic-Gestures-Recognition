@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+  wave_right       0.91      0.91      0.91        23
+   wave_left       1.00      0.93      0.96        27
+      circle       0.86      0.90      0.88        21
+     move_up       0.84      0.95      0.89        22
+   move_down       0.95      0.95      0.95        21
+       other       0.63      0.57      0.60        21
+
+    accuracy                           0.87       135
+   macro avg       0.87      0.87      0.87       135
+weighted avg       0.87      0.87      0.87       135
