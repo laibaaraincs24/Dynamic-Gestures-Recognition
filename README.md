@@ -5,7 +5,7 @@ trajectory features -> KNN / Random Forest / SVM -> slide commands.
 
 | Gesture | Action (default) |
 |---|---|
-| wave right | next slide |
+| wave right | next slide | 
 | wave left | previous slide |
 | circle in the air | pause / resume (black screen) |
 | move hand up | start / resume slideshow |
